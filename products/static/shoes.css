@@ -1,0 +1,642 @@
+
+/* =====================================
+   SHOES PAGE - GENERAL
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.shoe-hero,
+.shoe-intro,
+.shoe-products-section,
+.shoe-bottom-promo {
+    width: 90%;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.shoe-products-section {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #25251f;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #777767;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   PROMOTION SLIDER
+===================================== */
+
+.shoe-hero {
+    position: relative;
+    height: 560px;
+    margin-top: 24px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9e5d8;
+}
+
+.promotion-slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.promotion-slide.active {
+    display: grid;
+    animation: shoeFade 0.6s ease;
+}
+
+@keyframes shoeFade {
+    from {
+        opacity: 0.4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.promotion-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 55px 8%;
+    background: #e9e5d8;
+}
+
+.promotion-content h1 {
+    font-size: clamp(42px, 5vw, 76px);
+    line-height: 0.98;
+    letter-spacing: -3px;
+    margin: 0 0 20px;
+    color: #25251f;
+    font-weight: 900;
+}
+
+.promotion-content h1 span {
+    color: #898a70;
+}
+
+.promotion-content p {
+    max-width: 350px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #77766c;
+    margin: 0 0 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #25251f;
+    color: white;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #777b5e;
+    transform: translateY(-3px);
+}
+
+.promotion-content small {
+    margin-top: auto;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #77766c;
+}
+
+.promotion-image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #d8d5ca;
+}
+
+.promotion-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.promotion-controls {
+    position: absolute;
+    bottom: 24px;
+    right: 28px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    z-index: 5;
+}
+
+.promotion-dots {
+    display: flex;
+    gap: 8px;
+}
+
+.promotion-dot {
+    width: 8px;
+    height: 8px;
+    border: none;
+    border-radius: 50%;
+    background: #bcbdb5;
+    cursor: pointer;
+    padding: 0;
+}
+
+.promotion-dot.active {
+    width: 24px;
+    border-radius: 10px;
+    background: #25251f;
+}
+
+.promotion-arrows {
+    display: flex;
+    gap: 8px;
+}
+
+.promotion-prev,
+.promotion-next {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #f4f3ed;
+    color: #25251f;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.promotion-prev:hover,
+.promotion-next:hover {
+    background: #25251f;
+    color: white;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.shoe-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 65px 0 45px;
+}
+
+.shoe-intro h2 {
+    font-size: clamp(28px, 3vw, 40px);
+    letter-spacing: -1.5px;
+    margin: 0;
+    color: #25251f;
+}
+
+.shoe-intro h2 em {
+    color: #898a70;
+}
+
+.shoe-intro p {
+    max-width: 280px;
+    color: #77766c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   PRODUCT SECTION HEADING
+===================================== */
+
+.products-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.products-heading h2 {
+    margin: 0;
+    font-size: 27px;
+    letter-spacing: -0.8px;
+}
+
+#product-count {
+    font-size: 12px;
+    color: #77766c;
+    padding-bottom: 5px;
+}
+
+
+/* =====================================
+   FILTERS AND SEARCH
+===================================== */
+
+.product-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.shoe-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.filter-button {
+    border: 1px solid #deddd5;
+    border-radius: 25px;
+    padding: 10px 17px;
+    background: transparent;
+    color: #55554e;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: #25251f;
+    border-color: #25251f;
+    color: white;
+}
+
+#product-search {
+    width: 220px;
+    padding: 12px 16px;
+    border: 1px solid #deddd5;
+    border-radius: 25px;
+    background: transparent;
+    outline: none;
+    font-size: 12px;
+}
+
+#product-search:focus {
+    border-color: #777b5e;
+}
+
+
+/* =====================================
+   PRODUCT GRID
+===================================== */
+
+.shoe-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 42px;
+}
+
+.tshirt-card {
+    min-width: 0;
+    animation: cardAppear 0.35s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 370px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #e9e7df;
+}
+
+.product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.tshirt-card:hover .product-image img {
+    transform: scale(1.045);
+}
+
+.product-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    background: #f8f7f0;
+    color: #25251f;
+    padding: 7px 10px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   ADD TO BAG BUTTON
+===================================== */
+
+.quick-add {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: calc(100% - 24px);
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background: #fff;
+    color: #25251f;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+}
+
+.tshirt-card:hover .quick-add {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.quick-add:hover {
+    background: #25251f;
+    color: white;
+}
+
+.quick-add.added {
+    background: #27734e;
+    color: white;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   PRODUCT INFORMATION
+===================================== */
+
+.product-info {
+    padding: 14px 3px 0;
+}
+
+.product-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.product-title-row h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.product-price {
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.product-info p {
+    margin: 9px 0 15px;
+    color: #88877e;
+    font-size: 12px;
+}
+
+.product-category {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #898a70;
+}
+
+
+/* =====================================
+   NO PRODUCTS MESSAGE
+===================================== */
+
+#no-products {
+    padding: 50px 10px;
+    text-align: center;
+    color: #77766c;
+    font-size: 15px;
+}
+
+
+/* =====================================
+   BOTTOM PROMOTION
+===================================== */
+
+.shoe-bottom-promo {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    min-height: 350px;
+    margin-top: 80px;
+    margin-bottom: 55px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9e5d8;
+}
+
+.bottom-promo-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 8%;
+}
+
+.bottom-promo-content h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1;
+    letter-spacing: -2px;
+    margin: 0 0 18px;
+}
+
+.bottom-promo-content h2 em {
+    color: #898a70;
+}
+
+.bottom-promo-content p {
+    max-width: 330px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #77766c;
+    margin-bottom: 25px;
+}
+
+.bottom-promo-image {
+    min-height: 350px;
+    overflow: hidden;
+}
+
+.bottom-promo-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .shoe-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .product-image {
+        height: 330px;
+    }
+
+    .shoe-hero {
+        height: 480px;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .shoe-hero,
+    .shoe-intro,
+    .shoe-products-section,
+    .shoe-bottom-promo {
+        width: 94%;
+    }
+
+    .shoe-hero {
+        height: 650px;
+    }
+
+    .promotion-slide,
+    .promotion-slide.active {
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.85fr 1.15fr;
+    }
+
+    .promotion-content {
+        padding: 35px 7%;
+    }
+
+    .promotion-content h1 {
+        font-size: 45px;
+    }
+
+    .promotion-content small {
+        display: none;
+    }
+
+    .promotion-controls {
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .shoe-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 45px 0 30px;
+    }
+
+    .shoe-intro p {
+        margin: 0;
+    }
+
+    .shoe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 13px;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .product-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #product-search {
+        width: 100%;
+    }
+
+    .shoe-bottom-promo {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-promo-image {
+        min-height: 260px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .shoe-hero {
+        height: 570px;
+    }
+
+    .promotion-content h1 {
+        font-size: 38px;
+    }
+
+    .shoe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 390px;
+    }
+
+    .product-title-row h3 {
+        font-size: 14px;
+    }
+
+    .quick-add {
+        opacity: 1;
+        transform: none;
+    }
+
+    .products-heading h2 {
+        font-size: 22px;
+    }
+
+}

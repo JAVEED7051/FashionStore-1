@@ -1,0 +1,821 @@
+
+{% extends "products_layout.html" %}
+{% load static %}
+
+{% block product_list %}
+
+<link rel="stylesheet" href="{% static 'accessories.css' %}">
+
+<!-- =========================================
+     ACCESSORIES PAGE
+========================================= -->
+
+<main class="accessories-page">
+
+    <!-- =====================================
+         TOP PROMOTION STRIP
+    ====================================== -->
+
+    <div class="accessory-top-strip">
+        <span>Free shipping on orders over ₹999</span>
+        <span>30-day easy returns</span>
+        <span>Secure payments</span>
+        <span>Everyday technology, made simple</span>
+    </div>
+
+
+    <!-- =====================================
+         10-SLIDE HERO SLIDER
+    ====================================== -->
+
+    <section class="accessory-hero">
+
+        <div class="accessory-slider">
+
+            <!-- SLIDE 1 -->
+            <article class="accessory-slide active">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">THE EVERYDAY TECH COLLECTION</span>
+                    <h1>Small accessories.<br><span>Big possibilities.</span></h1>
+                    <p>Smart essentials for your phone, laptop, desk and everyday life.</p>
+                    <a href="#featured-products" class="hero-button">Shop accessories ↗</a>
+                    <small>01 / EVERYDAY TECH</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1400&q=85" alt="Modern electronics and gadgets">
+                </div>
+            </article>
+
+            <!-- SLIDE 2 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">POWER YOUR DAY</span>
+                    <h1>Charge faster.<br><span>Go further.</span></h1>
+                    <p>Discover reliable chargers, wireless charging pads and power banks.</p>
+                    <a href="#charging" class="hero-button">Shop charging ↗</a>
+                    <small>02 / POWER COLLECTION</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1400&q=85" alt="Electronic audio and charging accessories">
+                </div>
+            </article>
+
+            <!-- SLIDE 3 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">SOUND THAT MOVES YOU</span>
+                    <h1>Feel every<br><span>moment.</span></h1>
+                    <p>Wireless earbuds, headphones and speakers for your everyday soundtrack.</p>
+                    <a href="#audio" class="hero-button">Explore audio ↗</a>
+                    <small>03 / AUDIO COLLECTION</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1400&q=85" alt="Premium headphones">
+                </div>
+            </article>
+
+            <!-- SLIDE 4 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">DESIGNED FOR YOUR DESK</span>
+                    <h1>Make room<br><span>for better work.</span></h1>
+                    <p>Build a clean workstation with useful laptop and desktop accessories.</p>
+                    <a href="#workspace" class="hero-button">Shop workspace ↗</a>
+                    <small>04 / WORKSPACE</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85" alt="Laptop workstation">
+                </div>
+            </article>
+
+            <!-- SLIDE 5 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">YOUR TECH. YOUR STYLE.</span>
+                    <h1>Protect what<br><span>you carry.</span></h1>
+                    <p>Phone cases, screen protection and everyday device essentials.</p>
+                    <a href="#mobile-accessories" class="hero-button">Shop protection ↗</a>
+                    <small>05 / MOBILE ESSENTIALS</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1400&q=85" alt="Smartphone">
+                </div>
+            </article>
+
+            <!-- SLIDE 6 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">TECH THAT TRAVELS</span>
+                    <h1>Stay connected.<br><span>Anywhere.</span></h1>
+                    <p>Portable chargers, travel adapters and compact everyday tech.</p>
+                    <a href="#travel-tech" class="hero-button">Explore travel tech ↗</a>
+                    <small>06 / TRAVEL COLLECTION</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85" alt="Travel landscape">
+                </div>
+            </article>
+
+            <!-- SLIDE 7 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">SMARTER EVERY DAY</span>
+                    <h1>Stay in sync.<br><span>Stay active.</span></h1>
+                    <p>Smartwatches and wearable accessories that fit your routine.</p>
+                    <a href="#wearables" class="hero-button">Shop wearables ↗</a>
+                    <small>07 / SMART WEARABLES</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1400&q=85" alt="Smart wearable watch">
+                </div>
+            </article>
+
+            <!-- SLIDE 8 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">LEVEL UP YOUR SETUP</span>
+                    <h1>Play better.<br><span>Play your way.</span></h1>
+                    <p>Gaming controllers, headsets and accessories for your setup.</p>
+                    <a href="#gaming" class="hero-button">Explore gaming ↗</a>
+                    <small>08 / GAMING COLLECTION</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1400&q=85" alt="Gaming setup">
+                </div>
+            </article>
+
+            <!-- SLIDE 9 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">LESS CLUTTER. MORE CONTROL.</span>
+                    <h1>Connect it all.<br><span>Simply.</span></h1>
+                    <p>USB hubs, adapters and cables that keep your devices connected.</p>
+                    <a href="#connectivity" class="hero-button">Shop connectivity ↗</a>
+                    <small>09 / CONNECTIVITY</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=1400&q=85" alt="Computer accessories">
+                </div>
+            </article>
+
+            <!-- SLIDE 10 -->
+            <article class="accessory-slide">
+                <div class="hero-content">
+                    <span class="hero-eyebrow">THE TECH EDIT</span>
+                    <h1>Good tech.<br><span>Better everyday.</span></h1>
+                    <p>Find useful accessories for work, entertainment and life on the go.</p>
+                    <a href="#featured-products" class="hero-button">Discover the collection ↗</a>
+                    <small>10 / THE TECH EDIT</small>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1400&q=85" alt="Laptop and technology">
+                </div>
+            </article>
+
+            <!-- SLIDER CONTROLS -->
+            <div class="hero-controls">
+                <div class="hero-pagination">
+                    <span id="hero-slide-number">01</span>
+                    <span class="pagination-line"></span>
+                    <span>10</span>
+                </div>
+
+                <div class="hero-dots">
+                    {% for i in "1234567890" %}
+                    <button class="hero-dot {% if forloop.first %}active{% endif %}"
+                            aria-label="Go to slide {{ forloop.counter }}"></button>
+                    {% endfor %}
+                </div>
+
+                <div class="hero-arrows">
+                    <button class="hero-prev" aria-label="Previous slide">←</button>
+                    <button class="hero-next" aria-label="Next slide">→</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         INTRODUCTION
+    ====================================== -->
+
+    <section class="accessory-intro">
+        <div>
+            <span class="section-kicker">FASHION STORE / ACCESSORIES</span>
+            <h2>Technology for <em>everyday life.</em></h2>
+        </div>
+        <p>Useful essentials. Thoughtful details. Accessories that make your everyday devices work better.</p>
+    </section>
+
+
+    <!-- =====================================
+         SHOP BY CATEGORY
+    ====================================== -->
+
+    <section class="accessory-section" id="categories">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">FIND YOUR ESSENTIALS</span>
+                <h2>Shop by category</h2>
+            </div>
+            <span class="section-note">Explore all things tech ↗</span>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="#charging" class="category-card" data-category-link="charging">
+                <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=500&q=80" alt="Power bank">
+                <span>Charging</span>
+            </a>
+
+            <a href="#connectivity" class="category-card" data-category-link="cables">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&q=80" alt="USB cables">
+                <span>Cables & hubs</span>
+            </a>
+
+            <a href="#audio" class="category-card" data-category-link="audio">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Headphones">
+                <span>Audio</span>
+            </a>
+
+            <a href="#mobile-accessories" class="category-card" data-category-link="mobile">
+                <img src="https://images.unsplash.com/photo-1603313011108-4b4f6d6f2e1d?auto=format&fit=crop&w=500&q=80" alt="Mobile accessories">
+                <span>Phone accessories</span>
+            </a>
+
+            <a href="#workspace" class="category-card" data-category-link="workspace">
+                <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=500&q=80" alt="Computer mouse">
+                <span>Workspace</span>
+            </a>
+
+            <a href="#workspace" class="category-card" data-category-link="laptop">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Laptop accessories">
+                <span>Laptop accessories</span>
+            </a>
+
+            <a href="#wearables" class="category-card" data-category-link="wearables">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Smartwatch">
+                <span>Smart wearables</span>
+            </a>
+
+            <a href="#gaming" class="category-card" data-category-link="gaming">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=500&q=80" alt="Gaming accessories">
+                <span>Gaming</span>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================
+         PROMOTION BANNERS
+    ====================================== -->
+
+    <section class="accessory-promo-grid">
+
+        <article class="promo-card promo-dark" id="charging">
+            <div class="promo-content">
+                <span>POWER COLLECTION</span>
+                <h2>Charge without limits.</h2>
+                <p>Fast charging essentials for your everyday devices.</p>
+                <a href="#featured-products">Shop charging ↗</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=900&q=85" alt="Portable power bank">
+        </article>
+
+        <article class="promo-card promo-blue" id="audio">
+            <div class="promo-content">
+                <span>THE AUDIO EDIT</span>
+                <h2>Sound that moves you.</h2>
+                <p>Find your sound with headphones and wireless audio.</p>
+                <a href="#featured-products">Shop audio ↗</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85" alt="Wireless headphones">
+        </article>
+
+    </section>
+
+
+    <!-- =====================================
+         FEATURED PRODUCTS
+    ====================================== -->
+
+    <section class="accessory-section" id="featured-products">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">THE EVERYDAY EDIT</span>
+                <h2>Featured products</h2>
+            </div>
+            <span class="product-count" id="product-count">16 products</span>
+        </div>
+
+        <!-- FILTERS AND SEARCH -->
+        <div class="product-toolbar">
+
+            <div class="filter-list">
+                <button class="filter-button active" data-filter="all">All products</button>
+                <button class="filter-button" data-filter="charging">Charging</button>
+                <button class="filter-button" data-filter="audio">Audio</button>
+                <button class="filter-button" data-filter="mobile">Mobile</button>
+                <button class="filter-button" data-filter="workspace">Workspace</button>
+                <button class="filter-button" data-filter="wearables">Wearables</button>
+                <button class="filter-button" data-filter="gaming">Gaming</button>
+                <button class="filter-button" data-filter="connectivity">Connectivity</button>
+            </div>
+
+            <div class="product-tools">
+                <input type="search" id="product-search" placeholder="Search accessories...">
+
+                <select id="product-sort" aria-label="Sort products">
+                    <option value="popular">Featured</option>
+                    <option value="low-high">Price: Low to high</option>
+                    <option value="high-low">Price: High to low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+        </div>
+
+
+        <div class="accessory-product-grid" id="accessory-grid">
+
+            <!-- PRODUCT 1 -->
+            <article class="accessory-product-card" data-name="FlexaGear 65W GaN Charger" data-category="charging" data-price="1999" data-popularity="16">
+                <div class="product-image">
+                    <span class="product-badge">BESTSELLER</span>
+                    <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=800&q=85" alt="65W fast charger" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>FlexaGear 65W GaN Charger</h3>
+                        <span class="product-price">₹1,999</span>
+                    </div>
+                    <p>Compact fast charger · White</p>
+                    <span class="product-rating">★★★★★ <small>4.8 (120)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 2 -->
+            <article class="accessory-product-card" data-name="MagSafe Wireless Charger" data-category="charging" data-price="2499" data-popularity="15">
+                <div class="product-image">
+                    <span class="product-badge">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1615526675159-e248c3021d3f?auto=format&fit=crop&w=800&q=85" alt="Wireless phone charger" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>MagSafe Wireless Charger</h3>
+                        <span class="product-price">₹2,499</span>
+                    </div>
+                    <p>Wireless charging · White</p>
+                    <span class="product-rating">★★★★★ <small>4.7 (86)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 3 -->
+            <article class="accessory-product-card" data-name="NoisePro Bluetooth Headphones" data-category="audio" data-price="3999" data-popularity="14">
+                <div class="product-image">
+                    <span class="product-badge">POPULAR</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Bluetooth headphones" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>NoisePro Bluetooth Headphones</h3>
+                        <span class="product-price">₹3,999</span>
+                    </div>
+                    <p>Wireless audio · Black</p>
+                    <span class="product-rating">★★★★★ <small>4.8 (210)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 4 -->
+            <article class="accessory-product-card" data-name="ShieldPro Phone Case" data-category="mobile" data-price="799" data-popularity="13">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1603313011108-4b4f6d6f2e1d?auto=format&fit=crop&w=800&q=85" alt="Protective smartphone case" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>ShieldPro Phone Case</h3>
+                        <span class="product-price">₹799</span>
+                    </div>
+                    <p>Protective cover · Black</p>
+                    <span class="product-rating">★★★★☆ <small>4.6 (143)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 5 -->
+            <article class="accessory-product-card" data-name="USB-C 6-in-1 Hub" data-category="connectivity" data-price="2499" data-popularity="12">
+                <div class="product-image">
+                    <span class="product-badge">TRENDING</span>
+                    <img src="https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=800&q=85" alt="USB C hub adapter" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>USB-C 6-in-1 Hub</h3>
+                        <span class="product-price">₹2,499</span>
+                    </div>
+                    <p>Multiport adapter · Silver</p>
+                    <span class="product-rating">★★★★★ <small>4.7 (92)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 6 -->
+            <article class="accessory-product-card" data-name="LiteBuds Pro Wireless Earbuds" data-category="audio" data-price="2299" data-popularity="11">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=800&q=85" alt="Wireless earbuds" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>LiteBuds Pro Earbuds</h3>
+                        <span class="product-price">₹2,299</span>
+                    </div>
+                    <p>True wireless · White</p>
+                    <span class="product-rating">★★★★★ <small>4.8 (174)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 7 -->
+            <article class="accessory-product-card" data-name="Durable USB-C Cable" data-category="connectivity" data-price="399" data-popularity="10">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=85" alt="USB charging cable" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Durable USB-C Cable</h3>
+                        <span class="product-price">₹399</span>
+                    </div>
+                    <p>Braided cable · Black</p>
+                    <span class="product-rating">★★★★☆ <small>4.7 (91)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 8 -->
+            <article class="accessory-product-card" data-name="Adjustable Phone Stand" data-category="mobile" data-price="599" data-popularity="9">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&q=85" alt="Adjustable phone stand" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Adjustable Phone Stand</h3>
+                        <span class="product-price">₹599</span>
+                    </div>
+                    <p>Desk stand · Graphite</p>
+                    <span class="product-rating">★★★★☆ <small>4.6 (73)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 9 -->
+            <article class="accessory-product-card" data-name="20,000mAh Power Bank" data-category="charging" data-price="1799" data-popularity="8">
+                <div class="product-image">
+                    <span class="product-badge">BEST VALUE</span>
+                    <img src="https://images.unsplash.com/photo-1609592806596-b43bada2f4b2?auto=format&fit=crop&w=800&q=85" alt="Portable power bank" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>20,000mAh Power Bank</h3>
+                        <span class="product-price">₹1,799</span>
+                    </div>
+                    <p>Fast charging · Black</p>
+                    <span class="product-rating">★★★★★ <small>4.8 (198)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 10 -->
+            <article class="accessory-product-card" data-name="SmartFit Watch" data-category="wearables" data-price="2999" data-popularity="7">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Smart watch" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>SmartFit Watch</h3>
+                        <span class="product-price">₹2,999</span>
+                    </div>
+                    <p>Smart wearable · Black</p>
+                    <span class="product-rating">★★★★☆ <small>4.5 (112)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 11 -->
+            <article class="accessory-product-card" data-name="Mechanical Gaming Keyboard" data-category="gaming" data-price="3499" data-popularity="6">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=85" alt="Mechanical keyboard" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Mechanical Gaming Keyboard</h3>
+                        <span class="product-price">₹3,499</span>
+                    </div>
+                    <p>RGB keyboard · Black</p>
+                    <span class="product-rating">★★★★★ <small>4.8 (96)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 12 -->
+            <article class="accessory-product-card" data-name="Wireless Precision Mouse" data-category="workspace" data-price="1199" data-popularity="5">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=85" alt="Wireless computer mouse" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Wireless Precision Mouse</h3>
+                        <span class="product-price">₹1,199</span>
+                    </div>
+                    <p>Wireless mouse · Black</p>
+                    <span class="product-rating">★★★★☆ <small>4.6 (81)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 13 -->
+            <article class="accessory-product-card" data-name="Portable Bluetooth Speaker" data-category="audio" data-price="1899" data-popularity="4">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=85" alt="Bluetooth speaker" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Portable Bluetooth Speaker</h3>
+                        <span class="product-price">₹1,899</span>
+                    </div>
+                    <p>Portable audio · Black</p>
+                    <span class="product-rating">★★★★★ <small>4.7 (64)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 14 -->
+            <article class="accessory-product-card" data-name="Laptop Sleeve 15 Inch" data-category="workspace" data-price="999" data-popularity="3">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=85" alt="Laptop and sleeve" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Laptop Sleeve 15 Inch</h3>
+                        <span class="product-price">₹999</span>
+                    </div>
+                    <p>Protective sleeve · Grey</p>
+                    <span class="product-rating">★★★★☆ <small>4.5 (52)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 15 -->
+            <article class="accessory-product-card" data-name="USB-C Multiport Adapter" data-category="connectivity" data-price="1499" data-popularity="2">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=800&q=85" alt="Multiport USB adapter" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>USB-C Multiport Adapter</h3>
+                        <span class="product-price">₹1,499</span>
+                    </div>
+                    <p>USB-C connectivity · Silver</p>
+                    <span class="product-rating">★★★★☆ <small>4.6 (43)</small></span>
+                </div>
+            </article>
+
+            <!-- PRODUCT 16 -->
+            <article class="accessory-product-card" data-name="Gaming Controller" data-category="gaming" data-price="2799" data-popularity="1">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?auto=format&fit=crop&w=800&q=85" alt="Gaming controller" loading="lazy">
+                    <button class="quick-add">Add to bag +</button>
+                </div>
+                <div class="product-info">
+                    <div class="product-name-price">
+                        <h3>Wireless Gaming Controller</h3>
+                        <span class="product-price">₹2,799</span>
+                    </div>
+                    <p>Wireless gaming · Black</p>
+                    <span class="product-rating">★★★★★ <small>4.7 (75)</small></span>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-products" id="no-products" hidden>
+            No accessories found. Try another search or category.
+        </p>
+
+    </section>
+
+
+    <!-- =====================================
+         BEST SELLERS
+    ====================================== -->
+
+    <section class="accessory-section" id="bestsellers">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">CUSTOMER FAVOURITES</span>
+                <h2>Best sellers</h2>
+                <p class="section-description">The accessories people keep coming back for.</p>
+            </div>
+            <a href="#featured-products" class="text-link">View collection ↗</a>
+        </div>
+
+        <div class="best-seller-layout">
+
+            <div class="best-seller-products">
+
+                <article class="mini-product">
+                    <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=500&q=80" alt="Wireless earbuds">
+                    <h3>LiteBuds Pro</h3>
+                    <p>₹2,299</p>
+                </article>
+
+                <article class="mini-product">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=500&q=80" alt="USB cable">
+                    <h3>Durable USB-C Cable</h3>
+                    <p>₹399</p>
+                </article>
+
+                <article class="mini-product">
+                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=500&q=80" alt="Wireless mouse">
+                    <h3>Precision Mouse</h3>
+                    <p>₹1,199</p>
+                </article>
+
+                <article class="mini-product">
+                    <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=500&q=80" alt="Power bank">
+                    <h3>Power Bank</h3>
+                    <p>₹1,799</p>
+                </article>
+
+            </div>
+
+            <div class="bundle-promo">
+                <div>
+                    <span>THE EVERYDAY TECH BUNDLE</span>
+                    <h2>Better together.<br>Save on essentials.</h2>
+                    <p>Bring your everyday accessories together in one useful bundle.</p>
+                    <a href="#featured-products">Explore accessories ↗</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85" alt="Tech accessories bundle">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================
+         TRAVEL AND WORKSPACE PROMOTIONS
+    ====================================== -->
+
+    <section class="accessory-feature-panels">
+
+        <article class="feature-panel" id="travel-tech">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Travel accessories">
+            <div class="feature-panel-content">
+                <span>THE TRAVEL COLLECTION</span>
+                <h2>Travel light.<br>Stay connected.</h2>
+                <p>Portable power and useful tech for every journey.</p>
+                <a href="#featured-products">Explore travel tech ↗</a>
+            </div>
+        </article>
+
+        <article class="feature-panel" id="workspace">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85" alt="Workspace accessories">
+            <div class="feature-panel-content">
+                <span>THE WORKSPACE COLLECTION</span>
+                <h2>A better setup<br>starts here.</h2>
+                <p>Small upgrades for a more organised desk.</p>
+                <a href="#featured-products">Shop workspace ↗</a>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- =====================================
+         WEARABLES AND GAMING ANCHORS
+    ====================================== -->
+
+    <div class="accessory-anchor-row">
+        <span id="mobile-accessories"></span>
+        <span id="wearables"></span>
+        <span id="gaming"></span>
+        <span id="connectivity"></span>
+    </div>
+
+
+    <!-- =====================================
+         CUSTOMER REVIEWS
+    ====================================== -->
+
+    <section class="accessory-section reviews-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">REAL PEOPLE. REAL EXPERIENCES.</span>
+                <h2>What customers say</h2>
+            </div>
+        </div>
+
+        <div class="review-grid">
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p>"The charger is compact and works perfectly with my daily setup. Delivery was smooth too."</p>
+                <strong>Arjun R.</strong>
+                <span>Verified customer</span>
+            </article>
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p>"Good quality headphones and a clean shopping experience. The product looks just like the pictures."</p>
+                <strong>Sara K.</strong>
+                <span>Verified customer</span>
+            </article>
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p>"I bought a power bank and USB hub. Both are useful for work and travel."</p>
+                <strong>Rahul M.</strong>
+                <span>Verified customer</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SERVICE BENEFITS
+    ====================================== -->
+
+    <section class="accessory-benefits">
+
+        <div class="benefit-item">
+            <span>↗</span>
+            <div>
+                <h3>Free shipping</h3>
+                <p>On orders over ₹999</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <span>◇</span>
+            <div>
+                <h3>Easy returns</h3>
+                <p>30-day return policy</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <span>✓</span>
+            <div>
+                <h3>Secure payments</h3>
+                <p>Protected checkout</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <span>☏</span>
+            <div>
+                <h3>Customer support</h3>
+                <p>Here when you need us</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         NEWSLETTER
+    ====================================== -->
+
+    <section class="accessory-newsletter">
+        <div>
+            <span class="section-kicker">STAY IN THE LOOP</span>
+            <h2>Join our tech community.</h2>
+            <p>Get updates on new arrivals, useful accessories and special offers.</p>
+        </div>
+
+        <form class="newsletter-form" id="accessory-newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe ↗</button>
+        </form>
+    </section>
+
+</main>
+
+
+<script src="{% static 'accessories.js' %}"></script>
+
+{% endblock %}

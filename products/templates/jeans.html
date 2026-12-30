@@ -1,0 +1,410 @@
+
+{% extends "products_layout.html" %}
+{% load static %}
+
+{% block product_list %}
+
+<link rel="stylesheet" href="{% static 'jeans.css' %}">
+
+<!-- PROMOTION SLIDER -->
+<section class="jeans-hero">
+
+    <div class="hero-slide active">
+        <div class="hero-content">
+            <span>THE DENIM COLLECTION</span>
+            <h1>DENIM THAT<br>DEFINES YOU.</h1>
+            <p>Find your fit. Own your style. Discover everyday denim essentials.</p>
+            <a href="#jeans-products" class="hero-button">SHOP MEN'S JEANS →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1600&q=90" alt="Men's blue denim jeans">
+        </div>
+    </div>
+
+    <div class="hero-slide">
+        <div class="hero-content">
+            <span>THE ORIGINAL DENIM</span>
+            <h1>CLASSIC FIT.<br>TIMELESS STYLE.</h1>
+            <p>Discover classic straight fits made for every day.</p>
+            <a href="#jeans-products" class="hero-button">EXPLORE COLLECTION →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1600&q=90" alt="Classic denim fashion">
+        </div>
+    </div>
+
+    <div class="hero-slide">
+        <div class="hero-content">
+            <span>NEW SEASON DENIM</span>
+            <h1>MAKE ROOM<br>FOR YOUR STYLE.</h1>
+            <p>Relaxed, loose and baggy fits for a modern look.</p>
+            <a href="#shop-by-fit" class="hero-button">FIND YOUR FIT →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511196044526-5cb3bcb7071b?auto=format&fit=crop&w=1600&q=90" alt="Modern denim outfit">
+        </div>
+    </div>
+
+    <div class="hero-controls">
+        <div class="hero-dots">
+            <button class="hero-dot active" aria-label="Slide 1"></button>
+            <button class="hero-dot" aria-label="Slide 2"></button>
+            <button class="hero-dot" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="hero-arrows">
+            <button class="hero-prev" aria-label="Previous slide">←</button>
+            <button class="hero-next" aria-label="Next slide">→</button>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="jeans-intro">
+    <span>DENIM FOR EVERY DAY</span>
+    <h2>Find your fit. <em>Find your style.</em></h2>
+    <p>From timeless straight-leg jeans to modern relaxed fits, find denim that feels like you.</p>
+</section>
+
+
+<!-- SHOP BY FIT -->
+<section class="fit-section" id="shop-by-fit">
+
+    <div class="section-heading">
+        <div>
+            <span>EXPLORE THE COLLECTION</span>
+            <h2>Shop by fit</h2>
+        </div>
+        <p>Different fits. One personal style.</p>
+    </div>
+
+    <div class="fit-grid">
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="slim">
+            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=85" alt="Slim fit jeans">
+            <div class="fit-card-content">
+                <h3>Slim Fit</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="straight">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=85" alt="Straight fit jeans">
+            <div class="fit-card-content">
+                <h3>Straight Fit</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="loose">
+            <img src="https://images.unsplash.com/photo-1511196044526-5cb3bcb7071b?auto=format&fit=crop&w=700&q=85" alt="Loose fit jeans">
+            <div class="fit-card-content">
+                <h3>Loose & Baggy</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="relaxed">
+            <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&w=700&q=85" alt="Relaxed fit jeans">
+            <div class="fit-card-content">
+                <h3>Relaxed Fit</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="tapered">
+            <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=700&q=85" alt="Tapered jeans">
+            <div class="fit-card-content">
+                <h3>Tapered Fit</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+        <a href="#jeans-products" class="fit-card" data-fit-link="bootcut">
+            <img src="https://images.unsplash.com/photo-1506629905607-d9a8b5e8e6d3?auto=format&fit=crop&w=700&q=85" alt="Bootcut jeans">
+            <div class="fit-card-content">
+                <h3>Bootcut Fit</h3>
+                <span>SHOP NOW →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- PROMOTIONAL BANNER -->
+<section class="denim-promo">
+    <div class="denim-promo-image">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1400&q=90" alt="Denim collection">
+    </div>
+    <div class="denim-promo-content">
+        <span>THE DENIM EDIT</span>
+        <h2>Made for the<br>long run.</h2>
+        <p>Everyday denim. Comfortable fits. Effortless style.</p>
+        <a href="#jeans-products">DISCOVER DENIM →</a>
+    </div>
+</section>
+
+
+<!-- PRODUCT COLLECTION -->
+<section class="jeans-products-section" id="jeans-products">
+
+    <div class="products-heading">
+        <div>
+            <span>THE MEN'S COLLECTION</span>
+            <h2>Men's jeans</h2>
+            <p>Discover your next everyday favourite.</p>
+        </div>
+        <span class="product-count" id="product-count">12 products</span>
+    </div>
+
+    <!-- FILTERS AND SEARCH -->
+    <div class="product-toolbar">
+
+        <div class="filter-list">
+            <button class="filter-button active" data-filter="all">All jeans</button>
+            <button class="filter-button" data-filter="slim">Slim</button>
+            <button class="filter-button" data-filter="straight">Straight</button>
+            <button class="filter-button" data-filter="loose">Loose</button>
+            <button class="filter-button" data-filter="relaxed">Relaxed</button>
+            <button class="filter-button" data-filter="tapered">Tapered</button>
+            <button class="filter-button" data-filter="bootcut">Bootcut</button>
+        </div>
+
+        <div class="product-tools">
+            <input type="search" id="product-search" placeholder="Search jeans...">
+
+            <select id="product-sort">
+                <option value="popular">Sort: Popularity</option>
+                <option value="low-high">Price: Low to high</option>
+                <option value="high-low">Price: High to low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+
+    </div>
+
+
+    <!-- JEANS GRID -->
+    <div class="jeans-grid" id="jeans-grid">
+
+        <!-- PRODUCT 1 -->
+        <article class="jeans-card" data-name="511 Slim Fit Blue Jeans" data-category="slim" data-price="2399" data-popularity="12">
+            <div class="product-image">
+                <span class="product-badge">BESTSELLER</span>
+                <img src="https://levi.in/cdn/shop/files/182981954_01_Styleshot.jpg?v=1777893287" alt="Men's 511 blue slim fit jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 511 Slim Fit Jeans</h3>
+                    <span class="product-price">₹2,399</span>
+                </div>
+                <p>Mid rise · Slim fit · Blue</p>
+                <span class="product-fit">511™ SLIM</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 2 -->
+        <article class="jeans-card" data-name="513 Slim Straight Jeans" data-category="straight" data-price="2249" data-popularity="11">
+            <div class="product-image">
+                <span class="product-badge">POPULAR</span>
+                <img src="https://levi.in/cdn/shop/files/0038I0079.jpg?v=1791786188" alt="Men's 513 slim straight jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 513 Slim Straight Jeans</h3>
+                    <span class="product-price">₹2,249</span>
+                </div>
+                <p>Mid rise · Slim straight · Black</p>
+                <span class="product-fit">513™ SLIM STRAIGHT</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 3 -->
+        <article class="jeans-card" data-name="505 Straight Fit Jeans" data-category="straight" data-price="2999" data-popularity="10">
+            <div class="product-image">
+                <img src="https://levi.in/cdn/shop/files/005RC0120_09_AI.jpg?v=1796801225" alt="Men's 505 straight fit jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 505 Straight Fit Jeans</h3>
+                    <span class="product-price">₹2,999</span>
+                </div>
+                <p>Mid rise · Straight fit · Indigo</p>
+                <span class="product-fit">505™ STRAIGHT</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 4 -->
+        <article class="jeans-card" data-name="568 Loose Fit Jeans" data-category="loose" data-price="2999" data-popularity="9">
+            <div class="product-image">
+                <span class="product-badge">NEW STYLE</span>
+                <img src="https://images.unsplash.com/photo-1511196044526-5cb3bcb7071b?auto=format&fit=crop&w=900&q=85" alt="Men's loose fit denim jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 568 Loose Fit Jeans</h3>
+                    <span class="product-price">₹2,999</span>
+                </div>
+                <p>Mid rise · Loose fit · Blue</p>
+                <span class="product-fit">568™ LOOSE</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 5 -->
+        <article class="jeans-card" data-name="555 Relaxed Straight Jeans" data-category="relaxed" data-price="2399" data-popularity="8">
+            <div class="product-image">
+                <img src="https://levi.in/cdn/shop/files/005RF0031_09_Ai_3926ce16-8060-4c39-9aed-794bb21f8023.jpg?v=1793696939" alt="Men's 555 relaxed straight jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 555 Relaxed Jeans</h3>
+                    <span class="product-price">₹2,399</span>
+                </div>
+                <p>Mid rise · Relaxed straight · Black</p>
+                <span class="product-fit">555™ RELAXED</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 6 -->
+        <article class="jeans-card" data-name="512 Slim Taper Jeans" data-category="tapered" data-price="2499" data-popularity="7">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85" alt="Men's slim tapered blue jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 512 Slim Taper Jeans</h3>
+                    <span class="product-price">₹2,499</span>
+                </div>
+                <p>Mid rise · Slim tapered · Dark blue</p>
+                <span class="product-fit">512™ SLIM TAPER</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 7 -->
+        <article class="jeans-card" data-name="541 Athletic Taper Jeans" data-category="tapered" data-price="2799" data-popularity="6">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85" alt="Men's athletic tapered jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 541 Athletic Taper Jeans</h3>
+                    <span class="product-price">₹2,799</span>
+                </div>
+                <p>Mid rise · Athletic taper · Blue</p>
+                <span class="product-fit">541™ ATHLETIC</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 8 -->
+        <article class="jeans-card" data-name="501 Original Straight Jeans" data-category="straight" data-price="3999" data-popularity="15">
+            <div class="product-image">
+                <span class="product-badge">ICONIC FIT</span>
+                <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&w=900&q=85" alt="Men's original straight denim jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Men's 501 Original Jeans</h3>
+                    <span class="product-price">₹3,999</span>
+                </div>
+                <p>Regular rise · Straight fit · Blue</p>
+                <span class="product-fit">501® ORIGINAL</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 9 -->
+        <article class="jeans-card" data-name="Dark Blue Slim Fit Jeans" data-category="slim" data-price="2199" data-popularity="5">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85" alt="Dark blue slim fit denim" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Dark Blue Slim Fit Jeans</h3>
+                    <span class="product-price">₹2,199</span>
+                </div>
+                <p>Mid rise · Slim fit · Dark blue</p>
+                <span class="product-fit">SLIM FIT</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 10 -->
+        <article class="jeans-card" data-name="Light Blue Relaxed Jeans" data-category="relaxed" data-price="2249" data-popularity="4">
+            <div class="product-image">
+                <img src="https://levi.in/cdn/shop/files/005RF0032_09_Ai.jpg?v=1793697126" alt="Men's light blue relaxed jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Light Blue Relaxed Jeans</h3>
+                    <span class="product-price">₹2,249</span>
+                </div>
+                <p>Mid rise · Relaxed fit · Light blue</p>
+                <span class="product-fit">RELAXED FIT</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 11 -->
+        <article class="jeans-card" data-name="Black Slim Straight Jeans" data-category="straight" data-price="2399" data-popularity="3">
+            <div class="product-image">
+                <img src="https://levi.in/cdn/shop/files/0038I0082_09_Ai.jpg?v=1793689072" alt="Men's black slim straight jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Black Slim Straight Jeans</h3>
+                    <span class="product-price">₹2,399</span>
+                </div>
+                <p>Mid rise · Slim straight · Black</p>
+                <span class="product-fit">SLIM STRAIGHT</span>
+            </div>
+        </article>
+
+        <!-- PRODUCT 12 -->
+        <article class="jeans-card" data-name="Classic Blue Bootcut Jeans" data-category="bootcut" data-price="2699" data-popularity="2">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1506629905607-d9a8b5e8e6d3?auto=format&fit=crop&w=900&q=85" alt="Men's classic blue bootcut jeans" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Classic Blue Bootcut Jeans</h3>
+                    <span class="product-price">₹2,699</span>
+                </div>
+                <p>Mid rise · Bootcut fit · Blue</p>
+                <span class="product-fit">BOOTCUT FIT</span>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="no-products" id="no-products" hidden>No jeans found. Try another search or fit.</p>
+
+</section>
+
+
+<!-- BOTTOM PROMOTION -->
+<section class="jeans-bottom-banner">
+    <div>
+        <span>DENIM IS ALWAYS IN STYLE</span>
+        <h2>Wear it your way.</h2>
+        <p>Find the fit that works for you.</p>
+        <a href="#shop-by-fit">EXPLORE ALL FITS →</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=90" alt="Denim street style">
+</section>
+
+
+<script src="{% static 'jeans.js' %}"></script>
+
+{% endblock %}

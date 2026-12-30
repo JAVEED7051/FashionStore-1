@@ -1,0 +1,396 @@
+
+{% extends "products_layout.html" %}
+{% load static %}
+
+{% block product_list %}
+
+<link rel="stylesheet" href="{% static 'shoes.css' %}">
+
+<!-- ================================
+     PROMOTION SLIDER
+================================ -->
+
+<section class="shoe-hero">
+
+    <div class="promotion-slide active">
+        <div class="promotion-content">
+            <span class="eyebrow">FASHION STORE / FOOTWEAR</span>
+            <h1>RUN YOUR<br><span>OWN WAY.</span></h1>
+            <p>Discover everyday sneakers designed for comfort, movement and style.</p>
+            <a href="#shoe-products" class="hero-button">Shop footwear ↗</a>
+            <small>01 / EVERYDAY COMFORT</small>
+        </div>
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=90"
+                 alt="Red athletic sneakers">
+        </div>
+    </div>
+
+    <div class="promotion-slide">
+        <div class="promotion-content">
+            <span class="eyebrow">MADE FOR MOVEMENT</span>
+            <h1>STEP INTO<br><span>COMFORT.</span></h1>
+            <p>Lightweight sneakers for your everyday adventures.</p>
+            <a href="#shoe-products" class="hero-button">Explore collection ↗</a>
+            <small>02 / DAILY ESSENTIALS</small>
+        </div>
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1400&q=90"
+                 alt="Casual sneakers">
+        </div>
+    </div>
+
+    <div class="promotion-slide">
+        <div class="promotion-content">
+            <span class="eyebrow">NEW SEASON COLLECTION</span>
+            <h1>FIND YOUR<br><span>PACE.</span></h1>
+            <p>Fresh designs that bring performance and personal style together.</p>
+            <a href="#shoe-products" class="hero-button">Discover more ↗</a>
+            <small>03 / NEW COLLECTION</small>
+        </div>
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1400&q=90"
+                 alt="Modern sports shoes">
+        </div>
+    </div>
+
+    <div class="promotion-controls">
+        <div class="promotion-dots">
+            <button class="promotion-dot active" aria-label="Slide 1"></button>
+            <button class="promotion-dot" aria-label="Slide 2"></button>
+            <button class="promotion-dot" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="promotion-arrows">
+            <button class="promotion-prev" aria-label="Previous slide">←</button>
+            <button class="promotion-next" aria-label="Next slide">→</button>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================================
+     INTRODUCTION
+================================ -->
+
+<section class="shoe-intro">
+    <div>
+        <span class="eyebrow">FASHION STORE / SHOES</span>
+        <h2>Good shoes. <em>Better moves.</em></h2>
+    </div>
+
+    <p>
+        From everyday sneakers to performance-inspired footwear,
+        find the right pair for every step.
+    </p>
+</section>
+
+
+<!-- ================================
+     PRODUCT SECTION
+================================ -->
+
+<section class="shoe-products-section" id="shoe-products">
+
+    <div class="products-heading">
+        <div>
+            <span class="eyebrow">MADE TO MOVE</span>
+            <h2>Shop the collection</h2>
+        </div>
+
+        <span id="product-count">12 products</span>
+    </div>
+
+
+    <!-- CATEGORY FILTERS AND SEARCH -->
+
+    <div class="product-toolbar">
+
+        <div class="shoe-filters">
+
+            <button class="filter-button active" data-filter="all">All shoes</button>
+            <button class="filter-button" data-filter="running">Running</button>
+            <button class="filter-button" data-filter="lifestyle">Lifestyle</button>
+            <button class="filter-button" data-filter="sports">Sports</button>
+            <button class="filter-button" data-filter="casual">Casual</button>
+
+        </div>
+
+        <input
+            type="search"
+            id="product-search"
+            placeholder="Search shoes..."
+            aria-label="Search shoes">
+
+    </div>
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="shoe-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <article class="tshirt-card" data-name="Air Red Runner" data-category="running">
+            <div class="product-image">
+                <span class="product-tag">NEW IN</span>
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+                     alt="Red running sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Air Red Runner</h3>
+                    <span class="product-price">₹2,499</span>
+                </div>
+                <p>Lightweight fit · Red / White</p>
+                <span class="product-category">RUNNING</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article class="tshirt-card" data-name="Classic White Sneakers" data-category="lifestyle">
+            <div class="product-image">
+                <span class="product-tag">POPULAR</span>
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=85"
+                     alt="White lifestyle sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Classic White Sneakers</h3>
+                    <span class="product-price">₹2,199</span>
+                </div>
+                <p>Everyday fit · White</p>
+                <span class="product-category">LIFESTYLE</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article class="tshirt-card" data-name="Urban Black Sneakers" data-category="casual">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=85"
+                     alt="Black casual sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Urban Black Sneakers</h3>
+                    <span class="product-price">₹2,799</span>
+                </div>
+                <p>Street style · Black</p>
+                <span class="product-category">CASUAL</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article class="tshirt-card" data-name="Sport Blue Runner" data-category="running">
+            <div class="product-image">
+                <span class="product-tag">BEST SELLER</span>
+                <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85"
+                     alt="Blue sports shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Sport Blue Runner</h3>
+                    <span class="product-price">₹3,299</span>
+                </div>
+                <p>Performance fit · Blue</p>
+                <span class="product-category">RUNNING</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 5 -->
+
+        <article class="tshirt-card" data-name="Street Classic High Tops" data-category="lifestyle">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=900&q=85"
+                     alt="High top lifestyle shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Street Classic High Tops</h3>
+                    <span class="product-price">₹2,999</span>
+                </div>
+                <p>High-top fit · Neutral</p>
+                <span class="product-category">LIFESTYLE</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 6 -->
+
+        <article class="tshirt-card" data-name="Everyday Grey Sneakers" data-category="casual">
+            <div class="product-image">
+                <span class="product-tag">NEW STYLE</span>
+                <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85"
+                     alt="Grey everyday sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Everyday Grey Sneakers</h3>
+                    <span class="product-price">₹1,899</span>
+                </div>
+                <p>Casual fit · Grey</p>
+                <span class="product-category">CASUAL</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 7 -->
+
+        <article class="tshirt-card" data-name="Power Flex Trainer" data-category="sports">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=85"
+                     alt="Training shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Power Flex Trainer</h3>
+                    <span class="product-price">₹3,499</span>
+                </div>
+                <p>Training fit · Multi colour</p>
+                <span class="product-category">SPORTS</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 8 -->
+
+        <article class="tshirt-card" data-name="Minimal Beige Sneakers" data-category="lifestyle">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85"
+                     alt="Beige lifestyle sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Minimal Beige Sneakers</h3>
+                    <span class="product-price">₹2,599</span>
+                </div>
+                <p>Minimal fit · Beige</p>
+                <span class="product-category">LIFESTYLE</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 9 -->
+
+        <article class="tshirt-card" data-name="Active Pro Runner" data-category="running">
+            <div class="product-image">
+                <span class="product-tag">TRENDING</span>
+                <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85"
+                     alt="Performance running shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Active Pro Runner</h3>
+                    <span class="product-price">₹3,799</span>
+                </div>
+                <p>Running fit · Sport edition</p>
+                <span class="product-category">RUNNING</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 10 -->
+
+        <article class="tshirt-card" data-name="Court Side Sneakers" data-category="sports">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85"
+                     alt="Court sports sneakers" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Court Side Sneakers</h3>
+                    <span class="product-price">₹2,899</span>
+                </div>
+                <p>Sports fit · White / Blue</p>
+                <span class="product-category">SPORTS</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 11 -->
+
+        <article class="tshirt-card" data-name="Retro Street Shoes" data-category="casual">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=85"
+                     alt="Retro casual shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Retro Street Shoes</h3>
+                    <span class="product-price">₹2,399</span>
+                </div>
+                <p>Retro fit · Multicolour</p>
+                <span class="product-category">CASUAL</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 12 -->
+
+        <article class="tshirt-card" data-name="Premium White Runner" data-category="running">
+            <div class="product-image">
+                <span class="product-tag">PREMIUM</span>
+                <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=85"
+                     alt="Premium white running shoes" loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h3>Premium White Runner</h3>
+                    <span class="product-price">₹4,299</span>
+                </div>
+                <p>Premium fit · White</p>
+                <span class="product-category">RUNNING</span>
+            </div>
+        </article>
+
+    </div>
+
+    <p id="no-products" hidden>No shoes found. Try another search.</p>
+
+</section>
+
+
+<!-- ================================
+     BOTTOM PROMOTION
+================================ -->
+
+<section class="shoe-bottom-promo">
+
+    <div class="bottom-promo-content">
+        <span class="eyebrow">THE FASHION STORE APPROACH</span>
+        <h2>Move better.<br><em>Feel better.</em></h2>
+        <p>Find footwear that fits your everyday routine and your personal style.</p>
+        <a href="#shoe-products" class="hero-button">Find your pair ↗</a>
+    </div>
+
+    <div class="bottom-promo-image">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1400&q=90"
+             alt="Modern footwear collection" loading="lazy">
+    </div>
+
+</section>
+
+
+<script src="{% static 'shoes.js' %}"></script>
+
+{% endblock %}

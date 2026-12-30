@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example</title>
+</head>
+<body>
+    <h1>Profile</h1>
+
+    <form method="post" >
+        
+        {% csrf_token %}
+
+        {{ form.as_p}}
+        {% comment %} {{ form.as_ul}}
+        {{ form.as_table}}
+        {{ form.as_div}} {% endcomment %}
+
+        <input type="Submit">
+
+{% comment %} Name {{ form.name }}
+Email {{ form.email }}
+Phone {{ form.phone }}
+Age {{ form.age }}
+Password {{ form.password }}
+
+<input type="submit"> {% endcomment %}
+
+    </form>
+</body>
+</html>

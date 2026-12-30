@@ -1,0 +1,80 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TAP Fashion</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<main class="catalogue">
+
+
+    <h3>Hello,{{ request.user.username }}</h3>
+
+
+
+<form method="POST" action="{% url 'logout_view' %}">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
+
+
+
+
+    <h1>TAP Fashion</h1>
+    <p class="subtitle">Discover your everyday style.</p>
+
+    <p class="total">Total products: {{ products|length }}</p>
+
+    <div class="grid">
+
+        {% for product in products %}
+
+        <article class="card">
+<!-- Product Thumbnail Image -->
+{% if product.thumbnail %}
+    <div class="image-box">
+        <img src="{{ product.thumbnail }}"
+             alt="{{ product.title }}">
+    </div>
+{% endif %}
+
+            <p class="brand">
+                {{ product.brand }}
+            </p>
+
+            <h2>{{ product.title }}</h2>
+
+            <p class="description">
+                {% comment %} {{ product.description }} {% endcomment %}
+            </p>
+
+            <p class="price">
+                ₹{{ product.price }}
+            </p>
+
+            {% if product.stock > 0 %}
+                <p class="stock">In stock</p>
+            {% else %}
+                <p class="stock sold">Out of stock</p>
+            {% endif %}
+
+        </article>
+
+        {% empty %}
+
+            <p>No products available.</p>
+
+        {% endfor %}
+
+    </div>
+
+</main>
+
+</body>
+</html>

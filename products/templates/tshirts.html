@@ -1,0 +1,454 @@
+{% extends "products_layout.html" %}
+{% load static %}
+
+{% block product_list %}
+
+<link rel="stylesheet" href="{% static 'tshirts.css' %}">
+
+<!-- =================================
+     PROMOTION SLIDER
+================================= -->
+
+<section class="promotion-section">
+
+    <div class="promotion-slide active">
+        <div class="promotion-content">
+            <span class="promotion-label">THE EVERYDAY COLLECTION</span>
+            <h1>MOVE IN YOUR<br><span>OWN DIRECTION.</span></h1>
+            <p>Everyday essentials made for comfort, movement and your personal style.</p>
+            <a href="#tshirt-products" class="promotion-button">Shop the collection →</a>
+            <small>01 / EVERYDAY<br>Comfort that goes everywhere.</small>
+        </div>
+
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1400&q=85"
+                 alt="Men's casual fashion">
+        </div>
+    </div>
+
+    <div class="promotion-slide">
+        <div class="promotion-content">
+            <span class="promotion-label">THE CLASSIC EDIT</span>
+            <h1>KEEP IT<br><span>CLASSIC.</span></h1>
+            <p>Timeless polos and comfortable cotton T-shirts for every day.</p>
+            <a href="#tshirt-products" class="promotion-button">Explore styles →</a>
+            <small>02 / CLASSIC<br>Simple looks. Better comfort.</small>
+        </div>
+
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1400&q=85"
+                 alt="Men's T-shirt collection">
+        </div>
+    </div>
+
+    <div class="promotion-slide">
+        <div class="promotion-content">
+            <span class="promotion-label">MADE FOR EVERYDAY</span>
+            <h1>YOUR STYLE.<br><span>YOUR RULES.</span></h1>
+            <p>Discover relaxed fits, graphic prints and everyday essentials.</p>
+            <a href="#tshirt-products" class="promotion-button">Shop now →</a>
+            <small>03 / STREETWEAR<br>Wear what feels like you.</small>
+        </div>
+
+        <div class="promotion-image">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1400&q=85"
+                 alt="Casual streetwear fashion">
+        </div>
+    </div>
+
+    <div class="promotion-controls">
+        <div class="promotion-dots">
+            <button class="promotion-dot active" aria-label="Slide 1"></button>
+            <button class="promotion-dot" aria-label="Slide 2"></button>
+            <button class="promotion-dot" aria-label="Slide 3"></button>
+        </div>
+
+        <button class="promotion-prev" aria-label="Previous slide">←</button>
+        <button class="promotion-next" aria-label="Next slide">→</button>
+    </div>
+
+</section>
+
+
+<!-- =================================
+     PRODUCTS INTRODUCTION
+================================= -->
+
+<section class="tshirt-section" id="tshirt-products">
+
+    <div class="section-intro">
+        <div>
+            <span class="section-label">FASHION STORE / T-SHIRTS</span>
+            <h2>Good basics. <em>Better outfits.</em></h2>
+        </div>
+
+        <p>
+            Easy-to-wear pieces, considered details and
+            comfortable fits for every day.
+        </p>
+    </div>
+
+
+    <!-- =================================
+         PRODUCT HEADING AND FILTERS
+    ================================= -->
+
+    <div class="product-heading">
+        <div>
+            <span class="section-label">MADE TO BE WORN</span>
+            <h3>New Arrivals</h3>
+        </div>
+
+        <span id="product-count">12 products</span>
+    </div>
+
+    <div class="product-toolbar">
+
+        <div class="product-filters">
+
+            <button class="filter-button active" data-filter="all">All T-shirts</button>
+            <button class="filter-button" data-filter="oversized">Oversized</button>
+            <button class="filter-button" data-filter="printed">Printed</button>
+            <button class="filter-button" data-filter="basics">Basics</button>
+            <button class="filter-button" data-filter="polo">Polo</button>
+
+        </div>
+
+        <input type="search"
+               id="product-search"
+               placeholder="Search T-shirts..."
+               aria-label="Search products">
+
+    </div>
+
+
+    <!-- =================================
+         PRODUCT GRID
+    ================================= -->
+
+    <div class="tshirt-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <article class="tshirt-card"
+                 data-name="Everyday Oversized Tee"
+                 data-category="oversized">
+
+            <div class="product-image">
+                <span class="product-tag">NEW IN</span>
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's white oversized T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Everyday Oversized Tee</h4>
+                    <span class="product-price">₹899</span>
+                </div>
+                <p>Relaxed fit · Off white</p>
+                <span class="product-category">OVERSIZED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article class="tshirt-card"
+                 data-name="Essential Cotton Tee"
+                 data-category="basics">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's black cotton T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Essential Cotton Tee</h4>
+                    <span class="product-price">₹699</span>
+                </div>
+                <p>Regular fit · Black</p>
+                <span class="product-category">BASIC</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article class="tshirt-card"
+                 data-name="Graphic Statement Tee"
+                 data-category="printed">
+
+            <div class="product-image">
+                <span class="product-tag">POPULAR</span>
+                <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's graphic printed T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Graphic Statement Tee</h4>
+                    <span class="product-price">₹1,099</span>
+                </div>
+                <p>Relaxed fit · Graphic print</p>
+                <span class="product-category">PRINTED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article class="tshirt-card"
+                 data-name="Classic Everyday Polo"
+                 data-category="polo">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1625910513413-5fc45e8e4e0b?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's classic polo shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Classic Everyday Polo</h4>
+                    <span class="product-price">₹1,299</span>
+                </div>
+                <p>Regular fit · Earth brown</p>
+                <span class="product-category">POLO</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 5 -->
+
+        <article class="tshirt-card"
+                 data-name="Weekend Relaxed Tee"
+                 data-category="oversized">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's relaxed fit T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Weekend Relaxed Tee</h4>
+                    <span class="product-price">₹949</span>
+                </div>
+                <p>Oversized fit · Charcoal</p>
+                <span class="product-category">OVERSIZED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 6 -->
+
+        <article class="tshirt-card"
+                 data-name="Everyday Essential White"
+                 data-category="basics">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1527719327859-c6ce80353573?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's white crew neck T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Everyday Essential White</h4>
+                    <span class="product-price">₹799</span>
+                </div>
+                <p>Regular fit · White</p>
+                <span class="product-category">BASIC</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 7 -->
+
+        <article class="tshirt-card"
+                 data-name="Art Print Cotton Tee"
+                 data-category="printed">
+
+            <div class="product-image">
+                <span class="product-tag">JUST ADDED</span>
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's printed cotton T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Art Print Cotton Tee</h4>
+                    <span class="product-price">₹1,199</span>
+                </div>
+                <p>Relaxed fit · Printed</p>
+                <span class="product-category">PRINTED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 8 -->
+
+        <article class="tshirt-card"
+                 data-name="Modern Polo Shirt"
+                 data-category="polo">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's modern polo shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Modern Polo Shirt</h4>
+                    <span class="product-price">₹1,399</span>
+                </div>
+                <p>Regular fit · Olive</p>
+                <span class="product-category">POLO</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 9 -->
+
+        <article class="tshirt-card"
+                 data-name="Urban Street Oversized Tee"
+                 data-category="oversized">
+
+            <div class="product-image">
+                <span class="product-tag">TRENDING</span>
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's streetwear oversized T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Urban Street Oversized Tee</h4>
+                    <span class="product-price">₹1,099</span>
+                </div>
+                <p>Oversized fit · Streetwear</p>
+                <span class="product-category">OVERSIZED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 10 -->
+
+        <article class="tshirt-card"
+                 data-name="Classic Crew Neck"
+                 data-category="basics">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1564859228273-274232fdb516?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's classic crew neck T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Classic Crew Neck</h4>
+                    <span class="product-price">₹799</span>
+                </div>
+                <p>Regular fit · Grey</p>
+                <span class="product-category">BASIC</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 11 -->
+
+        <article class="tshirt-card"
+                 data-name="Vintage Graphic Tee"
+                 data-category="printed">
+
+            <div class="product-image">
+                <span class="product-tag">NEW STYLE</span>
+                <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's vintage graphic T-shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Vintage Graphic Tee</h4>
+                    <span class="product-price">₹1,249</span>
+                </div>
+                <p>Relaxed fit · Vintage print</p>
+                <span class="product-category">PRINTED</span>
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 12 -->
+
+        <article class="tshirt-card"
+                 data-name="Premium Men's Polo"
+                 data-category="polo">
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85"
+                     alt="Men's premium polo style shirt"
+                     loading="lazy">
+                <button class="quick-add">Add to bag +</button>
+            </div>
+
+            <div class="product-info">
+                <div class="product-title-row">
+                    <h4>Premium Men's Polo</h4>
+                    <span class="product-price">₹1,499</span>
+                </div>
+                <p>Regular fit · Navy</p>
+                <span class="product-category">POLO</span>
+            </div>
+        </article>
+
+    </div>
+
+    <p id="no-products" hidden>No products found. Try another search.</p>
+
+</section>
+
+
+<!-- =================================
+     BRAND PROMOTION
+================================= -->
+
+<section class="brand-promotion">
+
+    <div class="brand-promotion-content">
+        <span class="section-label">THE FASHION STORE APPROACH</span>
+        <h2>Wear what feels<br><em>like you.</em></h2>
+        <p>Thoughtful everyday styles. Comfortable fits. No complicated rules.</p>
+        <a href="#tshirt-products" class="promotion-button">Find your fit →</a>
+    </div>
+
+    <div class="brand-promotion-image">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85"
+             alt="Men's casual fashion collection"
+             loading="lazy">
+    </div>
+
+</section>
+
+
+<script src="{% static 'tshirts.js' %}"></script>
+
+{% endblock %}

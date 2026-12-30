@@ -1,0 +1,69 @@
+{% extends "layouts.html"  %} 
+
+{% block page_title %} Products  {% endblock %}
+
+{% block main_content %}  
+
+
+
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'navbar.css' %}">
+{% comment %} <link rel="stylesheet" href="{% static 'fashion.css' %}"> {% endcomment %}
+<link rel="stylesheet" href="{% static 'footer.css' %}">
+
+<nav class="navbar">
+
+    <!-- Logo -->
+    <div class="logo">
+        <a href="/">FASHION
+            <span>STORE</span>
+        </a>
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/products/watches/">Watches</a></li>
+        <li><a href="/products/tshirts/">T-Shirts</a></li>
+        <li><a href="/products/shoes/">Shoes</a></li>
+        <li><a href="/products/jeans/">Jeans</a></li>
+        <li><a href="/products/accessories/">Accessories</a></li>
+    </ul>
+
+    <!-- Right Side Icons -->
+    <div class="nav-icons">
+
+        <a href="#" title="Search">
+            <i class="icon">⌕</i>
+        </a>
+
+        <a href="#" title="My Account">
+            <i class="icon">♙</i>
+        </a>
+
+        <a href="#" title="Wishlist">
+            <i class="icon">♡</i>
+        </a>
+
+        <a href="#" title="Shopping Bag">
+            <i class="icon">▣</i>
+        </a>
+
+        <a href="#" class="login-btn">Login</a>
+
+    </div>
+
+</nav>
+
+    {% block promotions %} 
+    {% comment %} <h1>Promotions sections</h1> {% endcomment %}
+    {% endblock %}
+
+        {% block product_list %} 
+    <h1>products listing </h1>
+    {% endblock %}
+
+
+
+{% endblock%}

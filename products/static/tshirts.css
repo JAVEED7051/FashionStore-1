@@ -1,0 +1,593 @@
+/* =================================
+   GENERAL
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+.tshirt-section {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 45px 5%;
+    color: #24241f;
+    font-family: Arial, sans-serif;
+}
+
+.section-label {
+    display: block;
+    color: #777768;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   PROMOTION SLIDER
+================================= */
+
+.promotion-section {
+    width: 91%;
+    max-width: 1500px;
+    height: 430px;
+    margin: 25px auto 40px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9e5d7;
+}
+
+.promotion-slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 0.9fr 1fr;
+}
+
+.promotion-slide.active {
+    display: grid;
+}
+
+.promotion-content {
+    padding: 65px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.promotion-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #777768;
+    margin-bottom: 18px;
+}
+
+.promotion-content h1 {
+    font-size: clamp(35px, 4vw, 58px);
+    line-height: 0.98;
+    margin: 0 0 18px;
+    font-weight: 800;
+    color: #24241f;
+}
+
+.promotion-content h1 span {
+    color: #898a70;
+}
+
+.promotion-content p {
+    max-width: 340px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #777768;
+    margin-bottom: 22px;
+}
+
+.promotion-button {
+    display: inline-block;
+    background: #24241f;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.promotion-button:hover {
+    background: #777768;
+    transform: translateY(-2px);
+}
+
+.promotion-content small {
+    margin-top: auto;
+    padding-top: 25px;
+    font-size: 9px;
+    line-height: 1.6;
+    color: #555548;
+}
+
+.promotion-image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #d9d5c9;
+}
+
+.promotion-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.promotion-controls {
+    position: absolute;
+    right: 20px;
+    bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.promotion-controls button {
+    border: none;
+    cursor: pointer;
+}
+
+.promotion-prev,
+.promotion-next {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.8);
+    color: #222;
+    font-size: 17px;
+}
+
+.promotion-dots {
+    display: flex;
+    gap: 6px;
+    margin-right: 5px;
+}
+
+.promotion-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    padding: 0;
+    background: #aaa;
+}
+
+.promotion-dot.active {
+    background: #25251f;
+}
+
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.section-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.section-intro h2 {
+    font-size: 29px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.section-intro h2 em {
+    color: #898a70;
+}
+
+.section-intro > p {
+    max-width: 230px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #777;
+}
+
+
+/* =================================
+   PRODUCT HEADING
+================================= */
+
+.product-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.product-heading h3 {
+    margin: 0;
+    font-size: 23px;
+}
+
+#product-count {
+    font-size: 11px;
+    color: #777;
+}
+
+
+/* =================================
+   FILTERS AND SEARCH
+================================= */
+
+.product-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.product-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.filter-button {
+    border: 1px solid #deddd4;
+    background: transparent;
+    color: #555;
+    padding: 9px 15px;
+    border-radius: 25px;
+    font-size: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: #24241f;
+    color: white;
+    border-color: #24241f;
+}
+
+#product-search {
+    width: 190px;
+    padding: 10px 14px;
+    border: 1px solid #deddd4;
+    border-radius: 25px;
+    outline: none;
+    background: transparent;
+    font-size: 11px;
+}
+
+#product-search:focus {
+    border-color: #777768;
+}
+
+
+/* =================================
+   PRODUCT GRID
+================================= */
+
+.tshirt-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px 18px;
+}
+
+.tshirt-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-image {
+    position: relative;
+    height: 390px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #e9e7df;
+}
+
+.product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.tshirt-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+.product-tag {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    left: 12px;
+    padding: 6px 9px;
+    background: #f7f6ef;
+    color: #25251f;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.quick-add {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    width: calc(100% - 24px);
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #fff;
+    color: #24241f;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: 0.3s ease;
+}
+
+.tshirt-card:hover .quick-add {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.quick-add:hover {
+    background: #24241f;
+    color: white;
+}
+
+.quick-add.added {
+    background: #28784f;
+    color: white;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product-info {
+    padding: 14px 3px 0;
+}
+
+.product-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.product-title-row h4 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.product-price {
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.product-info p {
+    margin: 10px 0 14px;
+    color: #888;
+    font-size: 12px;
+}
+
+.product-category {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #898a70;
+}
+
+#no-products {
+    text-align: center;
+    padding: 40px 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =================================
+   BRAND PROMOTION
+================================= */
+
+.brand-promotion {
+    width: 91%;
+    max-width: 1500px;
+    min-height: 330px;
+    margin: 30px auto 55px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e9e5d7;
+}
+
+.brand-promotion-content {
+    padding: 50px 9%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.brand-promotion-content h2 {
+    font-size: 36px;
+    line-height: 1.05;
+    margin: 0 0 15px;
+}
+
+.brand-promotion-content h2 em {
+    color: #898a70;
+}
+
+.brand-promotion-content p {
+    max-width: 300px;
+    color: #777768;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.brand-promotion-image {
+    min-height: 330px;
+    overflow: hidden;
+}
+
+.brand-promotion-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .tshirt-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .product-image {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .promotion-section {
+        height: auto;
+        min-height: 570px;
+    }
+
+    .promotion-slide {
+        grid-template-columns: 1fr;
+        grid-template-rows: 270px 300px;
+    }
+
+    .promotion-content {
+        padding: 30px;
+    }
+
+    .promotion-content h1 {
+        font-size: 38px;
+    }
+
+    .promotion-content small {
+        display: none;
+    }
+
+    .promotion-controls {
+        bottom: 12px;
+    }
+
+    .section-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-intro > p {
+        max-width: 100%;
+    }
+
+    .product-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #product-search {
+        width: 100%;
+    }
+
+    .tshirt-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 12px;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .quick-add {
+        opacity: 1;
+        transform: none;
+        padding: 12px 5px;
+        font-size: 12px;
+    }
+
+    .brand-promotion {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-promotion-image {
+        min-height: 250px;
+    }
+
+}
+
+@media (max-width: 430px) {
+
+    .tshirt-section {
+        padding: 30px 4%;
+    }
+
+    .promotion-section,
+    .brand-promotion {
+        width: 94%;
+    }
+
+    .tshirt-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 10px;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .product-title-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .product-title-row h4 {
+        font-size: 12px;
+    }
+
+    .product-price {
+        font-size: 12px;
+    }
+
+    .product-info p {
+        font-size: 10px;
+    }
+
+    .filter-button {
+        padding: 8px 11px;
+        font-size: 9px;
+    }
+
+}
